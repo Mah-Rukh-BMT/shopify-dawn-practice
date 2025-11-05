@@ -1,0 +1,13 @@
+# Clone Dawn theme
+git clone https://github.com/Shopify/dawn.git
+
+# Go into folder
+cd dawn
+
+# Reinitialize it for your repo
+rm -rf .git
+git init
+git remote add origin https://github.com/YOUR-USERNAME/shopify-theme-test.git
+git add .
+git commit -m "Initial Dawn theme commit"
+git push -u origin main
